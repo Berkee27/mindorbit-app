@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MindOrbit</string>
+    <string name="welcome_title">MINDORBIT</string>
+    <string name="welcome_subtitle">Release your mental gravity.\nFeel the weightlessness.</string>
+    <string name="start_test_btn">Lighten Your Mind (Start Test) 🚀</string>
+    
+    <string name="question_progress">Question %1$d / %2$d</string>
+    <string name="result_screen_title">Mental State Analysis</string>
+    <string name="reset_test_btn">Recalibrate (Retake Test) 🔄</string>
+    <string name="made_by_footer">Made with 💜 by Sucuk</string>
+
+    <!-- 10 Motivational & Psychological Quotes -->
+    <string-array name="motivational_quotes">
+        <item>“You only carry the weight you choose to hold. Let go and float. 🪐”</item>
+        <item>“Close your eyes, take a deep breath, and feel the weightlessness of this moment. 🧘”</item>
+        <item>“Inner peace begins the moment you choose to let go of what you cannot control. 🍃”</item>
+        <item>“Just like stars in the deep cosmos, you shine brightest when you let go of the shadows. ✨”</item>
+        <item>“Your mind is like space: vast, limitless, and meant to be free of gravity. 🛸”</item>
+        <item>“Release the heavy anchors of yesterday. Today, you are light as stardust. 🌌”</item>
+        <item>“Soft minds float higher. Calmness is your superpower. ☁️”</item>
+        <item>“Quiet the mind, and the soul will speak in waves of peace. 🌊”</item>
+        <item>“In the realm of MindOrbit, stress has no pull on you. 💫”</item>
+        <item>“You are not defined by the gravity of your problems, but by the lightness of your spirit. ☄️”</item>
+    </string-array>
+
+    <!-- 20 Question Texts -->
+    <string-array name="questions_list">
+        <item>How do you feel when you have to make a sudden decision? 🤔</item>
+        <item>What is the very first thought that crosses your mind in the morning? 🌅</item>
+        <item>How do surrounding noises affect you when trying to focus? 🔊</item>
+        <item>How do you recharge your mind after a hectic day? 🔋</item>
+        <item>What do you feel when you think about your future plans? 🔮</item>
+        <item>What is your first reaction to an unexpected problem? ⚠️</item>
+        <item>Do you ever experience a state of \"flow\" where you lose track of time? 🌊</item>
+        <item>How would you describe the physical weight of your body right now? ⚖️</item>
+        <item>How do you listen to someone during a deep conversation? 💬</item>
+        <item>How do you feel after spending time on social media? 📱</item>
+        <item>What is your motivation level when you are about to finish a project? 🏁</item>
+        <item>What does your mind wander to when you are left completely alone? 🧘</item>
+        <item>What is the first thing that catches your eye during a nature walk? 🍃</item>
+        <item>How do you treat yourself when you feel you have failed at something? 💔</item>
+        <item>If you had a one-week vacation, how would you spend it? ✈️</item>
+        <item>How quickly do you adapt to changes in your life? 🔄</item>
+        <item>What scenes appear in your mind right before you fall asleep? 🌌</item>
+        <item>How organized is your workspace or living room? 🗂️</item>
+        <item>How do you feel when you take a deep breath? 💨</item>
+        <item>If you had to summarize your current mind state in one word, what would it be? 💭</item>
+    </string-array>
+
+    <!-- 20 Sets of Options (A, B, C, D) -->
+    <string-array name="options_q1">
+        <item>The weight of options feels completely overwhelming. 😰</item>
+        <item>I feel too exhausted to think and choose to postpone it. 😴</item>
+        <item>I can analyze the options quickly and logically. 🧠</item>
+        <item>I trust my intuition; I am at peace with whatever happens. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q2">
+        <item>A wave of worry about the uncertainties waiting for me. 😰</item>
+        <item>I wish I could stay in bed; I feel so drained already. 😴</item>
+        <item>I have great things to do today, I can\'t wait to start! ⚡</item>
+        <item>Grateful for a new day; I take a slow, peaceful breath. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q3">
+        <item>They irritate me instantly and speed up my heartbeat. 😰</item>
+        <item>They scatter my thoughts; I am too tired to block them. 😴</item>
+        <item>They might distract me briefly, but I refocus quickly. 🧠</item>
+        <item>They fade into the background; my mind remains calm. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q4">
+        <item>I keep worrying about tomorrow and cannot relax. 😰</item>
+        <item>I stare blankly at a screen or just lie down scrollless. 😴</item>
+        <item>I read a book or focus on learning something new. 🧠</item>
+        <item>I meditate, focus on my breath, or sit in silence. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q5">
+        <item>The uncertainty makes me anxious and fearful. 😰</item>
+        <item>I have neither the energy nor the hope to think about it. 😴</item>
+        <item>My goals are clear; I am planning my next steps. ⚡</item>
+        <item>The future is a sweet surprise; I am open to whatever comes. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q6">
+        <item>I panic and assume everything will go wrong. 😰</item>
+        <item>I feel too worn out to deal with it. 😴</item>
+        <item>I immediately start working on a logical action plan. 🧠</item>
+        <item>I accept the situation calmly and wait for a solution to form. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q7">
+        <item>Rarely; my mind is always busy with past regrets or future worries. 😰</item>
+        <item>Almost never; I am just trying to survive the day. 😴</item>
+        <item>Often; when I work on what I love, time just disappears. ⚡</item>
+        <item>Every moment feels mindful, light, and beyond time. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q8">
+        <item>Tense; my shoulders feel like they are carrying heavy rocks. 😰</item>
+        <item>Heavy like lead; even moving around feels difficult. 😴</item>
+        <item>Active and energetic; I am ready to jump into action. ⚡</item>
+        <item>Light as a feather; floating in a gravity-free space. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q9">
+        <item>I listen while planning my next response in my head. 😰</item>
+        <item>I struggle to follow; my attention drifts away constantly. 😴</item>
+        <item>I focus entirely on their words and remember details. 🧠</item>
+        <item>With empathy, without judgment, fully present in the moment. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q10">
+        <item>Anxious; comparing my life with others leaves me restless. 😰</item>
+        <item>Drained; my mind feels cluttered and sleepy. 😴</item>
+        <item>Inspired; I find useful ideas that I want to try out. 🧠</item>
+        <item>Unaffected; I easily log off and return to my reality. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q11">
+        <item>Tense; I worry about making mistakes at the last minute. 😰</item>
+        <item>Relieved but lazy; I don\'t have the energy for final details. 😴</item>
+        <item>Sharp; I double-check every detail to make it perfect. 🧠</item>
+        <item>Satisfied; I enjoy watching the final pieces come together. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q12">
+        <item>Past arguments or worst-case scenarios. 😰</item>
+        <item>A blank void; my thoughts feel sluggish and tired. 😴</item>
+        <item>Creative concepts, future plans, or exciting dreams. 🧠</item>
+        <item>The rhythm of my breathing and the peace of silence. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q13">
+        <item>I walk fast, thinking about where I need to arrive. 😰</item>
+        <item>The tiredness in my legs and how far I have walked. 😴</item>
+        <item>The geometric patterns of leaves and nature\'s systems. 🧠</item>
+        <item>The wind on my face and the rustling sound of leaves. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q14">
+        <item>I criticize myself harshly and feel deep guilt. 😰</item>
+        <item>I give up, thinking \"I knew I couldn\'t do it anyway.\" 😴</item>
+        <item>I analyze my mistakes and quickly search for a new path. 🧠</item>
+        <item>I show myself kindness, knowing it is just a learning phase. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q15">
+        <item>Checking work emails and unable to switch off my brain. 😰</item>
+        <item>Sleeping and staying in bed doing absolutely nothing. 😴</item>
+        <item>Exploring a new city and learning its culture. 🧠</item>
+        <item>Relaxing in a quiet cabin by the lake, just being present. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q16">
+        <item>Very slowly; changes stress me out and I cling to old routines. 😰</item>
+        <item>With difficulty; adapting takes too much effort. 😴</item>
+        <item>Fast; I quickly develop new strategies for the new situation. 🧠</item>
+        <item>Flowingly; I see change as a river and flow with it. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q17">
+        <item>Replaying awkward moments or worrying about tomorrow. 😰</item>
+        <item>Total darkness; my brain shuts down instantly from fatigue. 😴</item>
+        <item>Creative concepts, future plans, or exciting dreams. 🧠</item>
+        <item>A peaceful empty space, feeling completely safe. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q18">
+        <item>Messy; the clutter adds to my mental stress. 😰</item>
+        <item>Extremely messy, but I lack the energy to organize it. 😴</item>
+        <item>Well-organized and functional; everything has its place. 🧠</item>
+        <item>Minimalist and airy; it reflects a spacious mind. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q19">
+        <item>Tight; my chest feels restricted and I can\'t fully relax. 😰</item>
+        <item>Drained; breathing feels like it takes extra effort. 😴</item>
+        <item>Rejuvenated; the oxygen fills me with fresh energy. 🧠</item>
+        <item>Weightless; like I am floating upward into space. 🧘</item>
+    </string-array>
+
+    <string-array name="options_q20">
+        <item>Storm 😰</item>
+        <item>Empty battery 😴</item>
+        <item>Laser 🧠</item>
+        <item>Orbit 🧘</item>
+    </string-array>
+
+    <!-- State Result Strings -->
+    <string name="result_emoji_0">😰</string>
+    <string name="result_title_0">High Stress &amp; Gravity</string>
+    <string name="result_desc_0">Your mind is currently experiencing intense gravity. The heavy loads on your shoulders are pulling you down. Please decelerate, take deep breaths, and give yourself permission to rest. To enter the MindOrbit zone, you must release some of your self-imposed weights. 🌋</string>
+
+    <string name="result_emoji_1">🪫</string>
+    <string name="result_title_1">Mental Fatigue &amp; Exhaustion</string>
+    <string name="result_desc_1">Your mental battery is running dangerously low. The internal gravity feels so dense that even taking a step requires huge effort. Right now, what you need is not new goals, but simply to stop. Step away from screens and make sleep your priority. 😴</string>
+
+    <string name="result_emoji_2">⚡</string>
+    <string name="result_title_2">High Focus &amp; Mental Clarity</string>
+    <string name="result_desc_2">Congratulations! Your mind is operating at a perfectly balanced gravity level. Your thoughts are crystal clear, your goals are defined, and your attention is sharp. Use this \"flow\" state to learn new things, build projects, and unleash your creativity. 🧠</string>
+
+    <string name="result_emoji_3">🧘</string>
+    <string name="result_title_3">MindOrbit Calm &amp; Peace</string>
+    <string name="result_desc_3">Amazing! You have fully achieved the \"MindOrbit\" state. All mental weights have drifted away, and you are floating in a peaceful orbit. Enjoy the beauty of the present moment and radiate this lightness to everyone around you. 🛸</string>
+</resources>

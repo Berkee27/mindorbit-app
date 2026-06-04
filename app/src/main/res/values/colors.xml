@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors (Antigravity Space Theme) -->
+    <color name="bg_start">#1D1737</color>
+    <color name="bg_end">#0F0C1B</color>
+    
+    <!-- Primary and Secondary Actions -->
+    <color name="colorPrimary">#7C4DFF</color>
+    <color name="colorPrimaryDark">#5E35B1</color>
+    <color name="colorAccent">#00F5D4</color> <!-- Soft Teal -->
+    <color name="colorAccentLight">#9E82FF</color> <!-- Soft Lavender -->
+
+    <!-- Card Backgrounds (Glassmorphic dark feel) -->
+    <color name="card_bg">#251F47</color>
+    <color name="button_border">#4E438A</color>
+    <color name="button_selected">#3D3373</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3AEC6</color>
+    <color name="text_muted">#777292</color>
+
+    <!-- State Result Colors -->
+    <color name="state_stress">#FF5A79</color> <!-- Pastel Red/Pink -->
+    <color name="state_fatigue">#A78BFA</color> <!-- Soft Indigo -->
+    <color name="state_focus">#FFBD59</color> <!-- Soft Orange/Gold -->
+    <color name="state_calm">#00F5D4</color> <!-- Soft Teal/Green -->
+</resources>
